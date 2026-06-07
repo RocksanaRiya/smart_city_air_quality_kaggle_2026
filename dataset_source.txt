@@ -1,0 +1,1 @@
+Dataset source: Synthetic Kaggle-style dataset created for academic practice. Topic: Smart City Air Quality Index Prediction 2026.
